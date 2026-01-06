@@ -1,0 +1,6 @@
+SQL Server: sql-lab-dev-2ytsvvqiq5gau.database.windows.net
+Database: students-lab-db
+Admin Login: sqladmin
+
+Student Connection String Template:
+Server=sql-lab-dev-2ytsvvqiq5gau.database.windows.net;Database=students-lab-db;User Id=<student_username>;Password=<student_password>;Encrypt=True;TrustServerCertificate=False;
